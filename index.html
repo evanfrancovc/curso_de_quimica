@@ -36,6 +36,9 @@ canvas{display:block;width:100%;border:2px solid #dad5f5;border-radius:10px;box-
 .tabla small{display:block;font-size:11px;font-weight:400}
 .metal{background:#dfe9fb!important;border-color:#8fb0e6!important}.no{background:#dff5e4!important;border-color:#7cc794!important}.semi{background:#fff0cf!important;border-color:#dfb14c!important}.noble{background:#f3dcf6!important;border-color:#c98fd2!important}.raro{background:#eee!important;border-color:#aaa!important}
 .tabla button[aria-pressed=true]{outline:3px solid #221d3f}
+.reaccion{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:20px;font-weight:700;margin:12px 0}
+.termino{display:inline-flex;align-items:center;gap:4px}.termino select{width:auto;padding:6px}
+.ph{display:flex}.ph span{flex:1;text-align:center;color:#fff;font-weight:700;font-size:13px;padding:8px 0}.ph .aqui{outline:3px solid #221d3f;z-index:1}
 .leyenda{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
 .leyenda span{border:2px solid;border-radius:6px;padding:2px 8px;font-size:14px}
 .hoja{background:#fff;margin:16px auto;box-sizing:border-box;padding:14mm;box-shadow:0 2px 12px #0002;width:var(--w);min-height:var(--h);color:#000;font-size:13px}
@@ -71,6 +74,7 @@ a[href="/"]{display:inline-block;padding:12px 0}
 <script src="lecciones.js"></script>
 <script src="preguntas.js"></script>
 <script src="ejercicios.js"></script>
+<script src="modelos.js"></script>
 <script src="/supabase.js"></script>
 <script src="/comun/v1/avance.js"></script>
 <script>
@@ -103,6 +107,7 @@ function menu(){
  const toca=Cuenta.pendientes(k=>k in ESTUDIO),num=el("input",{id:"num",type:"number",min:1000,max:9999,value:semilla()});
  const premio=t=>{const r=Cuenta.record(t);return r!=null?`🏆 ${r}/10`:"sin practicar"};
  const fila=(texto,nota,onclick)=>{const b=btn("",onclick,"leccion");b.append(el("span",{textContent:texto}),el("span",{textContent:nota}));return b};
+ const lecciones=mas=>LECCIONES.flatMap((l,i)=>!!l.mas===mas?[fila(`${l.icono} ${i+1}. ${l.t}`,premio(l.id),()=>leccion(i))]:[]);
  pantalla(true,
   el("p",{},el("a",{href:"/",textContent:"← Todos los cursos"})),
   el("h1",{textContent:"🧪 Curso de Química"}),
@@ -110,8 +115,9 @@ function menu(){
   p("Es un curso de 1.º de secundaria, pero empieza desde cero. Si estás en primaria, también es para ti: ve en orden y a tu ritmo."),
   toca.length?btn(`🔁 Repaso de hoy (${toca.length} símbolo${toca.length===1?"":"s"})`,()=>jugar({tema:"repaso",titulo:"Repaso de hoy",lote:()=>tandaRepaso(toca,semillaJuego())}))
    :p(Cuenta.hayRepaso()?"🔁 Hoy no toca repasar nada. ¡Vuelve mañana!":"🔁 Practica los símbolos, y mañana tendrás tu primer repaso.","tip"),
-  el("h2",{textContent:"Lecciones"}),
-  ...LECCIONES.map((l,i)=>fila(`${l.icono} ${i+1}. ${l.t}`,premio(l.id),()=>leccion(i))),
+  el("h2",{textContent:"Lecciones"}),...lecciones(false),
+  el("h2",{textContent:"Para saber más"}),
+  p("Temas del currículo de España, para después de las primeras 9 lecciones.","tip"),...lecciones(true),
   el("h2",{textContent:"Más práctica"}),
   fila("🔤 Símbolos de los elementos",premio("simbolos"),()=>practicar("simbolos")),
   fila("🎲 Mezclado: de todos los temas",premio("mezclado"),()=>practicar("mezclado")),
@@ -130,8 +136,11 @@ function menu(){
 function leccion(i){
  const l=LECCIONES[i],exps=EXPERIMENTOS.map((e,j)=>[e,j]).filter(([e])=>e.l===l.id);
  pantalla(false,btn("← Menú",volver,"sec"),el("h1",{textContent:`${l.icono} ${l.t}`}),
+  ...(l.mas?[p("🌍 Para saber más: este tema no está en el plan de Bolivia para 1.º de secundaria. Lo tomamos del currículo de España.","tip")]:[]),
   el("div",{className:"texto"},...l.p.map(t=>p(t))),
   ...(l.id==="estados"?[simulador()]:[]),
+  ...(l.id==="ecuaciones"?[balanza()]:[]),
+  ...(l.id==="acidos"?[escalaPH()]:[]),
   ...(l.id==="tabla"||l.id==="formulas"?[btn("🗓️ Explorar la tabla periódica",tablaPeriodica,"sec")]:[]),
   el("div",{className:"card"},el("h3",{textContent:"Palabras nuevas"}),el("dl",{},...l.v.flatMap(([a,b])=>[el("dt",{textContent:a}),el("dd",{textContent:b})]))),
   el("div",{className:"card ok"},p("💡 "+l.idea)),
