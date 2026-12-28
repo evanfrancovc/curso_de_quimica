@@ -60,22 +60,25 @@ canvas{display:block;width:100%;border:2px solid #dad5f5;border-radius:10px;box-
 .casilla{border:.3mm solid;border-radius:1mm;text-align:center;padding:1mm 0;min-height:14mm;box-sizing:border-box;font-size:7.5px;line-height:1.3;overflow:hidden;print-color-adjust:exact;-webkit-print-color-adjust:exact}
 .casilla b{display:block;clear:both;font-size:17px;line-height:1.15}
 .casilla i{float:right;font-style:normal;margin-right:1mm}.casilla u{float:left;text-decoration:none;margin-left:1mm}
-#vista{overflow-x:auto}
+#vista{overflow-x:auto}#vista:empty{display:none}
 @media print{body{background:#fff;padding:0}.panel{display:none}#vista{overflow:visible}.hoja{margin:0;box-shadow:none;min-height:0;break-after:page}.hoja:last-child{break-after:auto}}
+/* Alto para tocarlo con el dedo */
+a[href="/"]{display:inline-block;padding:12px 0}
 </style>
 <style id="papelcss"></style>
 </head>
 <body>
 <main class="panel" id="app"></main>
-<div id="vista"></div>
+<div id="vista" role="region" aria-label="Hojas para imprimir" tabindex="0"></div>
 <script src="elementos.js"></script>
 <script src="lecciones.js"></script>
 <script src="preguntas.js"></script>
 <script src="ejercicios.js"></script>
 <script src="modelos.js"></script>
 <script src="/supabase.js"></script>
-<script src="cuenta.js"></script>
+<script src="/comun/v1/avance.js"></script>
 <script>
+const Cuenta=crearAvance({curso:"quimica",prefijo:"quimica",partes:["box"]});
 const $=id=>document.getElementById(id);
 function el(tag,props,...kids){const n=Object.assign(document.createElement(tag),props||{});n.append(...kids);return n}
 const btn=(textContent,onclick,className)=>el("button",{type:"button",textContent,onclick,className:className||""});
@@ -252,7 +255,7 @@ const titulo=t=>el("h2",{textContent:t}),fuerte=t=>el("strong",{textContent:t});
 const ABC="abcd";
 function mostrarHojas(paginas,echada){
  const f=PAPEL[sel.papel],[w,h]=echada?[f.h,f.w]:[f.w,f.h];
- pantalla(false,btn("← Menú",volver,"sec"),btn("🖨️ Imprimir",()=>window.print()),p("Imprime al 100 %."+(echada?" La hoja va echada (horizontal).":""),"tip"));
+ pantalla(false,btn("← Menú",volver,"sec"),el("h1",{textContent:"Hoja para imprimir"}),btn("🖨️ Imprimir",()=>window.print()),p("Imprime al 100 %."+(echada?" La hoja va echada (horizontal).":""),"tip"));
  $("papelcss").textContent=`@page{size:${f.size}${echada?" landscape":""};margin:0}`;
  $("vista").replaceChildren(...paginas.map(k=>{const s=el("section",{className:"hoja"+(echada?" echada":"")},...k);s.style.setProperty("--w",w+"mm");s.style.setProperty("--h",h+"mm");return s}));
 }

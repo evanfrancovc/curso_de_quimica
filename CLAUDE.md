@@ -4,13 +4,13 @@ Las reglas completas están en el `CLAUDE.md` del repositorio de la página prin
 
 ## Lo propio de este curso
 
-- Contenido: `lecciones.js` (lecciones, seguridad y experimentos), `preguntas.js` (opción múltiple y clasificar) y `elementos.js` (los 118 elementos, sus usos y las moléculas). `ejercicios.js` arma los ejercicios (los de números se calculan en `EXTRA`), `modelos.js` tiene la balanza de átomos y la escala de pH, `cuenta.js` guarda el avance e `index.html` lo muestra e imprime.
+- Contenido: `lecciones.js` (lecciones, seguridad y experimentos), `preguntas.js` (opción múltiple y clasificar) y `elementos.js` (los 118 elementos, sus usos y las moléculas). `ejercicios.js` arma los ejercicios (los de números se calculan en `EXTRA`), `modelos.js` tiene la balanza de átomos y la escala de pH, `comun/v1/avance.js` de la página principal guarda el avance e `index.html` lo muestra e imprime.
 - No hay niveles: el contenido es de 1.º de secundaria y lo ven todos, también primaria. No lo bloquees por curso y explica desde cero cada palabra nueva.
 - Las lecciones con `mas:true` vienen del currículo de España y la pantalla lo dice. Cada experimento va con una lección (`l`).
 - En las preguntas, la respuesta correcta va primero y solo una opción puede ser válida.
 - La misma semilla debe dar la misma hoja. Si agregas o cambias preguntas, avisa que las hojas ya impresas con ese número pueden cambiar.
 - Los experimentos son con cosas de la cocina, sin fuego, sin frascos cerrados con gas y con un adulto. Nunca uses productos de limpieza.
-- El avance vive en `public.progress` con `course = "quimica"`, y en `localStorage` con el prefijo `quimica:`. Si agregas un dato, agrégalo también en `juntar`, `completo` y `falta`.
+- El avance vive en `public.progress` con `course = "quimica"`, y en `localStorage` con el prefijo `quimica:`. Si agregas un dato, agrégalo también en `juntar` y `falta` de `comun/v1/avance.js`, y prueba los seis cursos que lo usan.
 - El repaso usa las 5 cajas de Inglés. El símbolo del elemento es su nombre en la caja.
 - `README.md` dice qué temas están en el plan oficial de Bolivia y cuáles son una propuesta.
 - Las preguntas son públicas: sirven para practicar, no para certificados.
