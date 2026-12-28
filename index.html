@@ -125,7 +125,7 @@ function menu(){
 }
 // ----- Lecciones -----
 function leccion(i){
- const l=LECCIONES[i],exps=EXPERIMENTOS.map((e,j)=>[e,j]).filter(([e])=>e.l===i);
+ const l=LECCIONES[i],exps=EXPERIMENTOS.map((e,j)=>[e,j]).filter(([e])=>e.l===l.id);
  pantalla(false,btn("← Menú",volver,"sec"),el("h1",{textContent:`${l.icono} ${l.t}`}),
   el("div",{className:"texto"},...l.p.map(t=>p(t))),
   ...(l.id==="estados"?[simulador()]:[]),
@@ -202,7 +202,7 @@ function experimento(i){
   el("div",{className:"card"},el("h3",{textContent:"Pasos"}),lista("ol",e.pasos)),
   el("div",{className:"card"},el("h3",{textContent:"Piensa"}),p(e.pregunta),el("details",{},el("summary",{textContent:"Ver la explicación"}),p(e.explica))),
   btn("📄 Imprimir la hoja del experimento",()=>hojaExperimento(i)),
-  btn(`Leer la lección: ${LECCIONES[e.l].t}`,()=>leccion(e.l),"sec"));
+  btn(`Leer la lección: ${TEMAS[e.l]}`,()=>leccion(LECCIONES.findIndex(l=>l.id===e.l)),"sec"));
 }
 // ----- Rondas -----
 function jugar(op){

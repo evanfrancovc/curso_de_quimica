@@ -1,8 +1,20 @@
 // Preguntas de opción múltiple, por tema. Cada una: [pregunta, respuesta correcta, [respuestas falsas], explicación].
 // La página mezcla las opciones: aquí la correcta va siempre primero, y solo una puede ser válida.
 const PREGUNTAS={
-materia:[
+quimica:[
  ["¿Qué estudia la química?","De qué están hechas las cosas y cómo cambian",["Cómo se mueven los planetas y las estrellas","Cómo vivían los pueblos hace muchos años"],"La química estudia la materia y sus cambios."],
+ ["¿Por qué se dice que la química es una ciencia experimental?","Porque sus ideas se prueban con experimentos",["Porque nunca se equivoca","Porque solo se estudia en libros"],"No basta con tener una idea: hay que comprobarla."],
+ ["¿Qué es una hipótesis?","Una respuesta posible que hay que probar",["El resultado final de un experimento","Un aparato del laboratorio"],"Primero propones una respuesta y después la compruebas."],
+ ["¿Qué haces primero cuando investigas algo?","Observar y hacerte una pregunta",["Escribir la conclusión","Anotar los resultados"],"La conclusión y los resultados vienen después del experimento."],
+ ["Quieres saber si el azúcar se disuelve más rápido en agua tibia que en agua fría. ¿Qué cambias entre los dos vasos?","Solo la temperatura del agua",["La temperatura y la cantidad de azúcar","El tamaño del vaso y la cantidad de agua"],"Si cambias dos cosas a la vez, no sabes cuál hizo la diferencia."],
+ ["Tu experimento no salió como pensabas. ¿Qué haces?","Anoto lo que pasó y busco por qué",["Cambio los resultados para que coincidan","Borro todo y digo que salió bien"],"Un resultado inesperado también enseña algo."],
+ ["¿Qué rama estudia sobre todo minerales, metales y sales?","La química inorgánica",["La química orgánica","La bioquímica"],"La orgánica estudia los compuestos del carbono, y la bioquímica, los seres vivos."],
+ ["¿Qué rama estudia los compuestos del carbono, como el alcohol y los plásticos?","La química orgánica",["La química inorgánica","La química analítica"],"\"Orgánica\" es la rama de los compuestos del carbono."],
+ ["¿Qué rama estudia las sustancias de los seres vivos?","La bioquímica",["La química inorgánica","La astronomía"],"\"Bio\" significa vida."],
+ ["Quieres saber si el agua de un río tiene plomo y cuánto. ¿Qué rama lo averigua?","La química analítica",["La química orgánica","La bioquímica"],"La analítica dice qué contiene una muestra y en qué cantidad."],
+ ["¿Cuál de estas acciones ayuda a cuidar la Madre Tierra?","Limpiar el agua usada antes de devolverla al río",["Echar aceite usado al desagüe","Quemar plásticos en el patio"],"El aceite ensucia el agua, y quemar plástico suelta gases dañinos."]
+],
+materia:[
  ["¿Cuál de estos es materia?","El aire",["La luz","El sonido"],"El aire tiene masa y ocupa un lugar, aunque no se vea. La luz y el sonido no."],
  ["¿Cuál de estos NO es materia?","Una idea",["Una nube","Un grano de arena"],"Una idea no tiene masa ni ocupa un lugar."],
  ["¿Con qué se mide la masa?","Con una balanza",["Con una regla","Con un termómetro"],"La balanza mide la masa, en gramos o kilogramos."],
@@ -56,6 +68,7 @@ mezclas:[
  ["¿Qué otro nombre tiene una mezcla homogénea?","Disolución",["Compuesto","Elemento"],"El agua con sal es una disolución."]
 ],
 cambios:[
+ ["El grafito y el diamante están hechos de carbono. ¿Qué son?","Alótropos",["Soluciones","Mezclas"],"Son formas distintas de un mismo elemento: sus átomos se unen de otra manera."],
  ["¿Qué ocurre siempre en un cambio químico?","Se forman sustancias nuevas",["El objeto se rompe en pedazos","La materia desaparece"],"Si hay una sustancia nueva, el cambio es químico."],
  ["¿Cómo se llaman las sustancias del comienzo de una reacción?","Reactivos",["Productos","Solutos"],"Los reactivos se transforman en productos."],
  ["¿Cómo se llaman las sustancias que se forman en una reacción?","Productos",["Reactivos","Solventes"],"Los productos están al final."],

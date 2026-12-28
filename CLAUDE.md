@@ -11,7 +11,7 @@ Las reglas completas están en el `CLAUDE.md` del repositorio de la página prin
 - Los experimentos son con cosas de la cocina, sin fuego, sin frascos cerrados con gas y con un adulto. Nunca uses productos de limpieza.
 - El avance vive en `public.progress` con `course = "quimica"`, y en `localStorage` con el prefijo `quimica:`. Si agregas un dato, agrégalo también en `juntar`, `completo` y `falta`.
 - El repaso usa las 5 cajas de Inglés. El símbolo del elemento es su nombre en la caja.
-- `README.md` dice qué temas se encontraron en un plan de Bolivia y cuáles son una propuesta.
+- `README.md` dice qué temas están en el plan oficial de Bolivia y cuáles son una propuesta.
 - Las preguntas son públicas: sirven para practicar, no para certificados.
 
 ## Lo mínimo, si no puedes abrir las reglas completas
