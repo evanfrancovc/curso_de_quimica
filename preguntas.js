@@ -2,6 +2,9 @@
 // La página mezcla las opciones: aquí la correcta va siempre primero, y solo una puede ser válida.
 const PREGUNTAS={
 quimica:[
+ ["Observas que una planta se marchita. ¿Cuál es una hipótesis?","Tal vez le falta agua",["La planta está marchita","Hoy regué la planta"],"Una hipótesis propone una causa que se puede probar."],
+ ["¿Por qué conviene repetir un experimento?","Para ver si sale lo mismo otra vez",["Para gastar los materiales","Para cambiar la pregunta"],"Si el resultado se repite, es más confiable."],
+ ["¿Cuál de estas cosas estudia la química?","Por qué se oxida un clavo",["Cuántos habitantes tiene una ciudad","Quién escribió un cuento"],"Al oxidarse se forma una sustancia nueva."],
  ["¿Qué estudia la química?","De qué están hechas las cosas y cómo cambian",["Cómo se mueven los planetas y las estrellas","Cómo vivían los pueblos hace muchos años"],"La química estudia la materia y sus cambios."],
  ["¿Por qué se dice que la química es una ciencia experimental?","Porque sus ideas se prueban con experimentos",["Porque nunca se equivoca","Porque solo se estudia en libros"],"No basta con tener una idea: hay que comprobarla."],
  ["¿Qué es una hipótesis?","Una respuesta posible que hay que probar",["El resultado final de un experimento","Un aparato del laboratorio"],"Primero propones una respuesta y después la compruebas."],
@@ -12,9 +15,13 @@ quimica:[
  ["¿Qué rama estudia los compuestos del carbono, como el alcohol y los plásticos?","La química orgánica",["La química inorgánica","La química analítica"],"\"Orgánica\" es la rama de los compuestos del carbono."],
  ["¿Qué rama estudia las sustancias de los seres vivos?","La bioquímica",["La química inorgánica","La astronomía"],"\"Bio\" significa vida."],
  ["Quieres saber si el agua de un río tiene plomo y cuánto. ¿Qué rama lo averigua?","La química analítica",["La química orgánica","La bioquímica"],"La analítica dice qué contiene una muestra y en qué cantidad."],
- ["¿Cuál de estas acciones ayuda a cuidar la Madre Tierra?","Limpiar el agua usada antes de devolverla al río",["Echar aceite usado al desagüe","Quemar plásticos en el patio"],"El aceite ensucia el agua, y quemar plástico suelta gases dañinos."]
+ ["¿Cuál de estas acciones ayuda a cuidar la Madre Tierra?","Limpiar el agua usada antes de devolverla al río",["Echar el aceite usado de cocina al desagüe","Quemar los plásticos usados en el patio"],"El aceite ensucia el agua, y quemar plástico suelta gases dañinos."]
 ],
 materia:[
+ ["¿Cuál es la fórmula de la densidad?","Masa dividida entre volumen",["Masa multiplicada por volumen","Volumen dividido entre masa"],"La densidad dice cuánta masa hay en cada unidad de volumen."],
+ ["Partes una barra de plastilina en dos mitades. ¿Qué pasa con la densidad de cada mitad?","Es la misma",["Es la mitad","Es el doble"],"Tiene la mitad de masa, pero también la mitad de volumen."],
+ ["¿Cómo mides el volumen de una piedra que no tiene forma regular?","La meto en agua y miro cuánto sube",["La peso en una balanza dos veces","Mido su temperatura con un termómetro"],"La piedra empuja un volumen de agua igual al suyo."],
+ ["Un corcho flota en el agua. ¿Cómo es su densidad?","Menor que la del agua",["Mayor que la del agua","Igual a cero"],"Lo menos denso flota. Nada que sea materia tiene densidad cero."],
  ["¿Cuál de estos es materia?","El aire",["La luz","El sonido"],"El aire tiene masa y ocupa un lugar, aunque no se vea. La luz y el sonido no."],
  ["¿Cuál de estos NO es materia?","Una idea",["Una nube","Un grano de arena"],"Una idea no tiene masa ni ocupa un lugar."],
  ["¿Con qué se mide la masa?","Con una balanza",["Con una regla","Con un termómetro"],"La balanza mide la masa, en gramos o kilogramos."],
@@ -28,6 +35,10 @@ materia:[
  ["Inflas un globo y ocupa más lugar. ¿Qué demuestra?","Que el aire tiene volumen",["Que el aire no es materia","Que el aire es un sólido"],"El aire ocupa un lugar dentro del globo: tiene volumen."]
 ],
 particulas:[
+ ["Ordena de menor a mayor.","Electrón, átomo, molécula de agua",["Átomo, electrón, molécula de agua","Molécula de agua, átomo, electrón"],"El electrón es parte del átomo, y la molécula de agua tiene 3 átomos."],
+ ["¿Qué hay entre el núcleo y los electrones de un átomo?","Espacio vacío",["Aire","Agua"],"El aire y el agua están hechos de átomos: no caben dentro de uno."],
+ ["Un átomo tiene 8 protones y otro también. ¿Qué puedes asegurar?","Son del mismo elemento",["Tienen la misma cantidad de neutrones","Están en la misma molécula"],"El número de protones dice qué elemento es."],
+ ["¿Qué cargas se atraen?","Una positiva y una negativa",["Dos que son positivas","Dos que son negativas"],"Las cargas opuestas se atraen y las iguales se rechazan."],
  ["¿Qué es una molécula?","Un grupo de átomos unidos",["Una parte del núcleo","Un átomo muy grande"],"Los átomos se unen y forman moléculas, como la de agua."],
  ["¿Qué es un átomo?","La parte más pequeña de un elemento que todavía es ese elemento",["Un grano de polvo que se ve con una lupa","Un grupo de moléculas unidas"],"Si partes un átomo de oro, sus pedazos ya no son oro."],
  ["¿Cuántos átomos tiene una molécula de agua?","3",["2","1"],"Tiene 2 de hidrógeno y 1 de oxígeno: 2 + 1 = 3."],
@@ -42,6 +53,10 @@ particulas:[
  ["¿Cuál es el más pequeño?","Un electrón",["Una molécula de agua","Un átomo de hierro"],"El electrón es una parte del átomo, y la molécula tiene varios átomos."]
 ],
 estados:[
+ ["¿Por qué puedes oler una sopa desde lejos?","Porque sus partículas se mueven por el aire",["Porque el olor es una luz muy débil","Porque el aire de la casa está quieto"],"Las partículas de un gas se mezclan solas. Se llama difusión."],
+ ["¿Qué pasa con la temperatura del agua mientras hierve?","Se queda igual",["Sube sin parar","Baja a 0 °C"],"El calor se usa para separar las moléculas, no para subir la temperatura."],
+ ["¿Por qué se puede apretar el aire de una jeringa cerrada y casi no se puede apretar el agua?","Porque en un gas hay mucho espacio entre las partículas",["Porque el aire no tiene masa","Porque las moléculas de agua son duras como piedra"],"En el líquido las partículas ya están juntas."],
+ ["Para que el vapor se condense, ¿qué debe hacer?","Perder calor",["Ganar calor","Ganar masa"],"Al enfriarse, las moléculas se juntan y forman gotas."],
  ["¿En qué estado las partículas solo vibran en su lugar?","Sólido",["Líquido","Gas"],"En el sólido están juntas y ordenadas: por eso conserva su forma."],
  ["¿En qué estado la materia toma la forma del vaso, pero mantiene su volumen?","Líquido",["Sólido","Gas"],"Las partículas del líquido se deslizan, pero siguen juntas."],
  ["¿En qué estado la materia ocupa todo el lugar que encuentra?","Gas",["Líquido","Sólido"],"Las partículas de un gas están separadas y se mueven libres."],
@@ -56,41 +71,57 @@ estados:[
  ["Al derretirse el hielo, ¿qué cambia?","Cómo se mueven y se ordenan sus moléculas",["Los átomos que tiene cada molécula","La sustancia: deja de ser agua"],"Es agua antes y después. Solo cambia el estado."]
 ],
 mezclas:[
+ ["¿Cuál es la diferencia entre el agua y el agua con gas?","El agua con gas es una mezcla",["El agua con gas es un elemento","El agua es una mezcla y el agua con gas no"],"Tiene agua y dióxido de carbono disuelto."],
+ ["¿Cómo separas aceite y agua?","Los dejo reposar y saco una capa",["Los paso por un colador","Uso un imán"],"Son dos líquidos que no se mezclan: el aceite queda arriba."],
+ ["Separas la tinta de un marcador en varios colores sobre un papel. ¿Cómo se llama el método?","Cromatografía",["Tamizado","Decantación"],"El agua arrastra unos colores más lejos que otros."],
+ ["¿Qué método usarías para separar alcohol y agua?","Destilación",["Filtración","Imantación"],"El alcohol hierve a menos temperatura (78 °C): se evapora primero y luego se condensa."],
  ["En el agua con azúcar, ¿cuál es el soluto?","El azúcar",["El agua","El vaso"],"El soluto es lo que se disuelve."],
  ["En el agua con sal, ¿cuál es el solvente?","El agua",["La sal","El aire"],"El solvente es lo que disuelve."],
  ["¿Cómo separas la arena del agua?","Con un filtro",["Con un imán","Agitando más"],"La arena no se disuelve: queda en el papel y el agua pasa."],
- ["¿Cómo recuperas la sal disuelta en agua?","Dejando que el agua se evapore",["Con un colador","Con un imán"],"El agua se va al aire y la sal queda. El colador no detiene la sal disuelta."],
+ ["¿Cómo recuperas la sal disuelta en agua?","Dejando que el agua se evapore",["Pasándola por un colador fino","Acercando un imán fuerte"],"El agua se va al aire y la sal queda. El colador no detiene la sal disuelta."],
  ["¿Cómo separas clavos de hierro mezclados con arena, rápido y sin mojarlos?","Con un imán",["Por evaporación","Por destilación"],"El imán atrae el hierro y no la arena."],
  ["¿Cómo separas la harina de los grumos más grandes?","Con un tamiz o colador",["Con un imán","Por evaporación"],"El tamizado separa granos de distinto tamaño."],
  ["Dejas quieta agua con barro y el barro baja. ¿Cómo se llama ese método?","Decantación",["Destilación","Tamizado"],"Lo más pesado baja y después separas el agua con cuidado."],
- ["¿Qué es un compuesto?","Una sustancia pura con átomos de elementos distintos unidos",["Una mezcla de varios líquidos","Una sustancia con un solo tipo de átomo"],"El agua es un compuesto: hidrógeno y oxígeno unidos."],
+ ["¿Qué es un compuesto?","Una sustancia pura con átomos de elementos distintos unidos",["Una mezcla de varios líquidos que no se separan nunca","Una sustancia pura con un solo tipo de átomo"],"El agua es un compuesto: hidrógeno y oxígeno unidos."],
  ["¿Cuál de estas sustancias es un elemento?","El cobre",["El agua","La sal de cocina"],"El cobre solo tiene átomos de cobre. Las otras dos son compuestos."],
  ["¿Qué otro nombre tiene una mezcla homogénea?","Disolución",["Compuesto","Elemento"],"El agua con sal es una disolución."]
 ],
 cambios:[
+ ["¿Qué gas necesita una vela para seguir encendida?","Oxígeno",["Dióxido de carbono","Helio"],"Si la tapas, se acaba el oxígeno disponible y se apaga."],
+ ["Congelas agua y luego la derrites. ¿Qué demuestra que fue un cambio físico?","Que vuelve a ser agua líquida, igual que antes",["Que cambió de sustancia dos veces","Que perdió sus átomos"],"No apareció ninguna sustancia nueva."],
+ ["¿Qué forman los átomos en una reacción química?","Uniones nuevas entre ellos",["Átomos de otro elemento","Más átomos que al comienzo"],"Se separan y se juntan de otra manera, pero siguen siendo los mismos."],
+ ["En la fotosíntesis, ¿cuáles son los reactivos?","Agua y dióxido de carbono",["Oxígeno y azúcar","Luz y tierra"],"Se forman azúcar y oxígeno. La luz da la energía, pero no es una sustancia."],
  ["El grafito y el diamante están hechos de carbono. ¿Qué son?","Alótropos",["Soluciones","Mezclas"],"Son formas distintas de un mismo elemento: sus átomos se unen de otra manera."],
  ["¿Qué ocurre siempre en un cambio químico?","Se forman sustancias nuevas",["El objeto se rompe en pedazos","La materia desaparece"],"Si hay una sustancia nueva, el cambio es químico."],
  ["¿Cómo se llaman las sustancias del comienzo de una reacción?","Reactivos",["Productos","Solutos"],"Los reactivos se transforman en productos."],
  ["¿Cómo se llaman las sustancias que se forman en una reacción?","Productos",["Reactivos","Solventes"],"Los productos están al final."],
  ["En una caja cerrada hay 10 gramos de reactivos y reaccionan todos. ¿Cuánta masa hay al final?","10 gramos",["Menos de 10 gramos","Más de 10 gramos"],"Es la ley de conservación de la masa: los átomos solo se reordenan."],
- ["Un papel se quema y queda poca ceniza. ¿Dónde está el resto de la materia?","En los gases y el humo que se fueron al aire",["Desapareció para siempre","Se convirtió en luz"],"La materia no desaparece: una parte pasó al aire."],
+ ["Un papel se quema y queda poca ceniza. ¿Dónde está el resto de la materia?","En los gases y el humo que se fueron al aire",["En ninguna parte: desapareció para siempre","En la luz: toda se convirtió en luz"],"La materia no desaparece: una parte pasó al aire."],
  ["¿Cuál es una pista de un cambio químico?","Aparece un olor distinto",["El objeto cambia de lugar","El objeto se corta en dos"],"Un olor distinto puede venir de una sustancia nueva."],
  ["El agua hierve y salen burbujas. ¿Es un cambio químico?","No, porque el vapor sigue siendo agua",["Sí, porque siempre que hay burbujas es químico","Sí, porque el agua se convierte en aire"],"Las burbujas son una pista, no una prueba. Aquí son de vapor de agua."],
- ["¿Qué es la energía?","La capacidad de producir cambios",["Una sustancia líquida","Un tipo de átomo"],"La energía no es materia, pero la materia la puede guardar o soltar."],
+ ["¿Qué es la energía?","La capacidad de producir cambios",["Una sustancia que se guarda","Un tipo de átomo muy liviano"],"La energía no es materia, pero la materia la puede guardar o soltar."],
  ["¿De dónde toman energía las plantas para la fotosíntesis?","De la luz",["Del sonido","Del viento"],"Con la luz, el agua y el dióxido de carbono fabrican su alimento."],
  ["Una vela encendida, ¿qué hace con la energía?","La suelta como luz y calor",["La toma de la oscuridad","La convierte en átomos"],"La cera reacciona con el oxígeno del aire y suelta energía."]
 ],
 formulas:[
+ ["¿Cuál de estas es la fórmula de una sustancia con dos elementos distintos?","CO₂",["O₂","N₂"],"Tiene carbono y oxígeno. O₂ y N₂ tienen un solo elemento."],
+ ["El hierro es Fe. ¿Qué elementos hay en Fe₂O₃, uno de los óxidos del hierro?","Hierro y oxígeno",["Flúor y oxígeno","Hierro y oro"],"Fe es hierro y O es oxígeno. El flúor es F, sin la \"e\"."],
+ ["¿Cuántos átomos hay en total en Fe₂O₃?","5",["2","6"],"2 de hierro y 3 de oxígeno: 2 + 3 = 5."],
+ ["¿Qué fórmula tiene la sal de cocina?","NaCl",["H₂O","CO₂"],"Na es sodio y Cl es cloro."],
  ["¿Qué es un elemento?","Una sustancia con un solo tipo de átomo",["Una mezcla de dos sustancias","Cualquier cosa que se pueda tocar"],"El oro solo tiene átomos de oro."],
  ["¿Cuántos elementos se conocen hoy?","118",["26","1000"],"La tabla periódica tiene 118 elementos."],
  ["¿Cómo se escribe bien el símbolo del calcio?","Ca",["CA","ca"],"La primera letra en mayúscula y la segunda en minúscula."],
- ["¿Qué es CO, con las dos letras en mayúscula?","Una molécula con carbono y oxígeno",["El símbolo del cobalto","El símbolo del cobre"],"El cobalto se escribe Co, con la \"o\" minúscula."],
+ ["¿Qué es CO, con las dos letras en mayúscula?","Una molécula con carbono y oxígeno",["El símbolo del cobalto, un metal","El símbolo del cobre, un metal"],"El cobalto se escribe Co, con la \"o\" minúscula."],
  ["En H₂O, ¿qué indica el 2?","Que hay 2 átomos de hidrógeno",["Que hay 2 átomos de oxígeno","Que hay 2 moléculas de agua"],"El número pequeño cuenta los átomos de su izquierda."],
  ["En CO₂, ¿por qué el carbono no lleva número?","Porque hay 1 solo átomo",["Porque no hay ninguno","Porque es un metal"],"Cuando no hay número, es 1."],
  ["¿Por qué el símbolo del hierro es Fe?","Porque viene de su nombre en latín, ferrum",["Porque lo descubrió alguien llamado Fe","Porque Hi ya es de otro elemento"],"Varios símbolos antiguos vienen del latín."],
  ["El símbolo del sodio en Bolivia es Na. ¿Cuál es en Japón?","Na",["So","Sd"],"Los símbolos son iguales en todos los países."]
 ],
 tabla:[
+ ["¿Qué tienen en común los elementos de una misma fila?","Están en el mismo período",["Están en el mismo grupo","Tienen el mismo número de protones"],"Las filas son los períodos."],
+ ["Un material brilla, se dobla sin romperse y conduce la electricidad. ¿Qué es probablemente?","Un metal",["Un gas noble","Un no metal"],"Son propiedades de los metales."],
+ ["El elemento número 20 es el calcio. ¿Cuántos protones tiene el elemento número 21?","21",["20","22"],"El número atómico es la cantidad de protones."],
+ ["¿Por qué el silicio se llama metaloide?","Porque tiene propiedades de metal y de no metal",["Porque es un metal mucho más pesado que otros","Porque es un gas a temperatura ambiente"],"Conduce la electricidad solo un poco, y por eso sirve para los chips."],
  ["¿Cómo se ordenan los elementos en la tabla periódica?","Por su número atómico",["Por orden alfabético","Por su color"],"El número atómico es la cantidad de protones."],
  ["¿Cómo se llaman las filas de la tabla?","Períodos",["Grupos","Familias"],"Filas: períodos. Columnas: grupos."],
  ["¿Cómo se llaman las columnas de la tabla?","Grupos",["Períodos","Niveles"],"Hay 18 grupos."],
@@ -103,6 +134,10 @@ tabla:[
  ["¿Dónde están casi todos los no metales?","Arriba a la derecha",["Abajo a la izquierda","En el centro"],"El hidrógeno es la excepción: está a la izquierda."]
 ],
 bolivia:[
+ ["¿En qué parte del cuerpo hay más calcio?","En los huesos y los dientes",["En el pelo y las uñas","En la sangre y la piel"],"Casi todo el calcio está allí."],
+ ["¿Qué metal se extrae en San Cristóbal, Potosí, y se usa para proteger el acero del óxido?","Zinc",["Litio","Oro"],"El acero cubierto de zinc se llama galvanizado, como la calamina."],
+ ["¿Qué ventaja tiene reciclar aluminio?","Se gasta menos energía y se cava menos",["El aluminio reciclado se vuelve plata","Las latas pesan más"],"Fundir latas usadas gasta mucha menos energía que sacar el metal del mineral."],
+ ["El bronce se hace con dos metales que hay en Bolivia. ¿Cuáles?","Cobre y estaño",["Litio y sodio","Plomo y hierro"],"El bronce es una aleación de cobre y estaño."],
  ["¿Qué elemento hay en mayor masa en tu cuerpo?","Oxígeno",["Hierro","Calcio"],"Unos 65 de cada 100 kilogramos. Mucho está en el agua."],
  ["¿Qué elemento de los huesos obtienes de la leche?","Calcio",["Helio","Cobre"],"Los huesos tienen calcio y fósforo."],
  ["¿Para qué necesita hierro tu cuerpo?","Para que la sangre lleve oxígeno",["Para que los huesos sean metálicos","Para que el pelo brille"],"El hierro está en la hemoglobina de la sangre."],
@@ -113,8 +148,76 @@ bolivia:[
  ["¿Qué mineral hay en el Mutún, en Santa Cruz?","Mineral de hierro",["Mineral de litio","Sal de cocina"],"El hierro sirve para fabricar acero."],
  ["¿Qué metal se saca de Corocoro, en La Paz?","Cobre",["Litio","Estaño"],"El cobre (Cu) se usa en los cables eléctricos."],
  ["¿Qué es un yacimiento?","Un lugar con mucho mineral",["Una máquina para fundir metal","Un tipo de átomo"],"Cuando se explota, allí se abre una mina."],
- ["¿Por qué los minerales son un recurso no renovable?","Porque se acaban y no se reponen en poco tiempo",["Porque nadie los necesita","Porque crecen cada año"],"Tardan muchísimo en formarse."],
- ["¿Qué haces con las pilas usadas?","Las llevas a un punto de recolección",["Las quemas","Las tiras al río"],"Tienen sustancias que ensucian el agua y el suelo. Quemarlas es peligroso."]
+ ["¿Por qué los minerales son un recurso no renovable?","Porque se acaban y no se reponen en poco tiempo",["Porque casi nadie los necesita hoy en día","Porque crecen cada año dentro de la tierra"],"Tardan muchísimo en formarse."],
+ ["¿Qué haces con las pilas usadas?","Las llevas a un punto de recolección",["Las quemas lejos de tu casa","Las entierras en el jardín"],"Tienen sustancias que ensucian el agua y el suelo. Quemarlas es peligroso."]
+],
+isotopos:[
+ ["¿Qué es un isótopo?","Un átomo del mismo elemento con distinto número de neutrones",["Un átomo de otro elemento con distinto número de protones","Una molécula con dos átomos del mismo elemento"],"Los protones no cambian: si cambiaran, sería otro elemento."],
+ ["¿Qué suma el número másico?","Protones y neutrones",["Protones y electrones","Electrones y neutrones"],"Casi toda la masa del átomo está en el núcleo."],
+ ["¿Qué tienen igual el carbono-12 y el carbono-14?","Los protones",["Los neutrones","El número másico"],"Los dos tienen 6 protones. Uno tiene 6 neutrones y el otro 8."],
+ ["Un átomo pierde un electrón. ¿Cómo queda?","Con carga positiva",["Con carga negativa","Sin carga"],"Le queda un protón de más."],
+ ["Un átomo gana un electrón. ¿Cómo queda?","Con carga negativa",["Con carga positiva","Sin carga"],"Tiene un electrón más que protones."],
+ ["¿Por qué se unen Na⁺ y Cl⁻ en la sal?","Porque sus cargas son opuestas y se atraen",["Porque los dos tienen carga positiva","Porque los dos son el mismo elemento"],"Positivo y negativo se atraen."],
+ ["¿Quién descubrió que el átomo tiene un núcleo muy pequeño?","Rutherford",["Dalton","Mendeléiev"],"Lanzó partículas contra una lámina de oro, y unas pocas rebotaron."],
+ ["¿Qué descubrió Thomson?","El electrón",["El neutrón","La tabla periódica"],"Su modelo tenía electrones dentro de una esfera positiva."],
+ ["¿Por qué cambiaron los modelos del átomo?","Porque aparecieron datos que el modelo anterior no explicaba",["Porque los átomos cambiaron de forma con los años","Porque los dibujos de los modelos viejos se perdieron"],"Un modelo se mejora cuando no encaja con lo que se mide."],
+ ["¿Qué átomo tiene 1 protón y 1 neutrón?","Un isótopo del hidrógeno",["Un átomo de helio","Un ion de oxígeno"],"Con 1 protón siempre es hidrógeno. El helio tiene 2."]
+],
+disoluciones:[
+ ["¿Qué significa que una disolución está saturada?","Que ya no puede disolver más soluto",["Que tiene muy poco soluto","Que está hirviendo"],"Lo que agregues queda en el fondo."],
+ ["Agregas agua a un jugo. ¿Qué pasa con su concentración?","Baja",["Sube","No cambia"],"Hay el mismo soluto en más líquido."],
+ ["¿Cómo queda el té si agregas más azúcar y se disuelve?","Más concentrado",["Más diluido","Sin soluto"],"Hay más soluto en casi la misma cantidad de agua."],
+ ["¿Cómo se disuelve más azúcar en un vaso de agua?","Con el agua caliente",["Con el agua helada","Con un vaso más alto"],"La solubilidad del azúcar sube con la temperatura."],
+ ["¿Dónde dura más el gas de un refresco?","En la refrigeradora",["Al sol","Cerca de la cocina"],"Los gases se disuelven mejor en agua fría."],
+ ["Remueves el azúcar con una cuchara. ¿Qué consigues?","Que se disuelva más rápido",["Que quepa el doble de azúcar","Que el azúcar cambie de sustancia"],"Remover ayuda a la rapidez, no a la cantidad máxima."],
+ ["¿Qué es la solubilidad?","La mayor cantidad que se puede disolver",["El tiempo que tarda en disolverse","El color de la disolución"],"Depende de la sustancia, del solvente y de la temperatura."],
+ ["¿Qué quiere decir 30 g/L de azúcar?","30 gramos de azúcar en cada litro",["30 litros de azúcar en cada gramo","30 gramos de agua en cada litro"],"Son los gramos de soluto en cada litro de disolución."]
+],
+ecuaciones:[
+ ["¿Qué significa la flecha en una ecuación química?","Se transforma en",["Es mayor que","Se suma con"],"Los reactivos se transforman en los productos."],
+ ["¿Qué va a la izquierda de la flecha?","Los reactivos",["Los productos","Los catalizadores"],"Los productos van a la derecha."],
+ ["¿Qué número puedes cambiar para ajustar una ecuación?","El número grande, delante de la fórmula",["El número pequeño de la fórmula","El número atómico"],"Si cambias el pequeño, cambias la sustancia."],
+ ["¿Por qué hay que ajustar una ecuación?","Porque los átomos no aparecen ni desaparecen",["Para que se vea más larga","Para que la reacción sea más rápida"],"Es la conservación de la masa."],
+ ["En 2 H₂ + O₂ → 2 H₂O, ¿cuántas moléculas de agua se forman?","2",["1","4"],"El número grande delante de H₂O es 2."],
+ ["En 2 H₂ + O₂ → 2 H₂O, ¿cuántas moléculas de oxígeno se usan?","1",["2","0"],"O₂ no lleva número grande: significa 1."],
+ ["¿Qué diferencia hay entre 2 O y O₂?","2 O son dos átomos separados y O₂ es una molécula",["Ninguna: son dos formas de escribir lo mismo","2 O es agua y O₂ es aire"],"El número pequeño dice que los átomos están unidos."],
+ ["Cambias H₂O por H₂O₂ para que cuadren los átomos. ¿Está bien?","No, porque H₂O₂ es otra sustancia",["Sí, si los átomos cuadran","Sí, porque las dos son agua"],"H₂O₂ es agua oxigenada."]
+],
+rapidez:[
+ ["¿Por qué la comida dura más en la refrigeradora?","Porque el frío hace más lentas las reacciones",["Porque el frío elimina los átomos","Porque allí no hay aire"],"También hace más lentos a los microbios."],
+ ["¿Qué se quema más rápido, con el mismo peso?","La viruta de madera",["Un tronco entero","Las dos igual"],"La viruta tiene más superficie en contacto con el aire."],
+ ["¿Qué hace un catalizador?","Acelera una reacción sin gastarse",["Detiene todas las reacciones","Se convierte en el producto"],"Al final sigue ahí."],
+ ["¿Cómo se llaman los catalizadores de los seres vivos?","Enzimas",["Isótopos","Indicadores"],"La amilasa de la saliva es una."],
+ ["¿Cuál de estas reacciones es la más lenta?","Un clavo que se oxida",["Un fósforo que se quema","Vinagre con bicarbonato"],"La oxidación tarda días o semanas."],
+ ["¿Qué tienen que hacer las partículas para reaccionar?","Chocar con bastante energía",["Quedarse quietas","Alejarse unas de otras"],"Con más choques, la reacción va más rápido."],
+ ["Usas vinagre mezclado con agua en vez de vinagre solo. ¿Qué pasa con la reacción?","Va más lenta",["Va más rápida","Va igual de rápido"],"Hay menos partículas de ácido en el mismo lugar."],
+ ["¿Por qué conviene masticar bien?","Porque los trozos pequeños se digieren más rápido",["Porque la comida gana masa en la boca","Porque así no hay reacciones químicas"],"Hay más superficie para que actúen las enzimas."],
+ ["Subes la temperatura. ¿Por qué la reacción va más rápido?","Porque las partículas se mueven más rápido y chocan más",["Porque hay más átomos","Porque las partículas se hacen más grandes"],"El calor no crea átomos: les da más movimiento."],
+ ["Quieres saber si la temperatura cambia la rapidez. ¿Qué dejas igual?","La cantidad de cada sustancia",["La temperatura","Nada: cambio todo a la vez"],"Solo debe cambiar lo que quieres investigar."]
+],
+acidos:[
+ ["¿Qué pH tiene una sustancia neutra?","7",["0","14"],"El agua pura es neutra."],
+ ["¿Cuál de estos es un ácido?","El jugo de limón",["El jabón","El bicarbonato"],"Su pH es más o menos 2."],
+ ["¿Cuál de estos es una base?","El jabón",["El vinagre","El jugo de naranja"],"Su pH es mayor que 7."],
+ ["¿Para qué sirve un indicador?","Para saber si algo es ácido o básico por su color",["Para medir la masa de una sustancia","Para calentar una mezcla sin fuego"],"El repollo morado es un indicador natural."],
+ ["¿Qué se forma cuando un ácido y una base se neutralizan?","Agua y una sal",["Solo oxígeno","Un metal"],"\"Sal\" es un grupo de sustancias, y la de cocina es una de ellas."],
+ ["¿Cómo sabes de forma segura si un líquido desconocido es ácido?","Con un indicador y un adulto",["Probando una gota","Tocándolo con el dedo"],"Los ácidos y las bases fuertes queman."],
+ ["Un líquido tiene pH 3 y otro pH 4. ¿Cuál es más ácido?","El de pH 3, 10 veces más",["El de pH 4, 10 veces más","Los dos igual"],"Cuanto más bajo el pH, más ácido."],
+ ["¿Dónde hay un ácido en tu cuerpo que ayuda a digerir?","En el estómago",["En los huesos","En el pelo"],"El jugo gástrico es muy ácido."],
+ ["Un suelo es demasiado ácido. ¿Qué le echa el agricultor?","Cal, que es una base",["Vinagre, que es un ácido","Azúcar, que es dulce"],"La base neutraliza parte del ácido."],
+ ["El jugo de repollo morado se pone rosado con una gota de un líquido. ¿Qué era?","Un ácido",["Una base","Agua pura"],"Con una base se pone azul o verdoso."]
+],
+casa:[
+ ["En una etiqueta hay una calavera. ¿Qué avisa?","Que es muy venenoso",["Que se quema con facilidad","Que es para huesos"],"Solo lo maneja un adulto."],
+ ["En una etiqueta hay una llama. ¿Qué avisa?","Que se quema con facilidad",["Que hay que calentarlo","Que quema la piel si lo tocas"],"Se guarda lejos del fuego y del calor. Para la piel hay otro dibujo: corrosivo."],
+ ["¿Qué significa corrosivo?","Que quema la piel o daña los metales",["Que se congela con mucha rapidez","Que suelta un olor muy agradable"],"Algunos destapacaños son corrosivos."],
+ ["¿Qué pasa si se mezcla lavandina con vinagre?","Sale cloro, un gas venenoso",["Limpia mejor y no hay peligro","Se forma agua potable"],"Los productos de limpieza no se mezclan."],
+ ["¿Por qué no se guarda un limpiador en una botella de refresco?","Porque alguien puede beberlo por error",["Porque el limpiador se vuelve dulce","Porque la botella pesa menos"],"Cada producto va en su envase, con su etiqueta."],
+ ["¿Por qué el monóxido de carbono es tan peligroso?","Porque es venenoso y no se ve ni se huele",["Porque es de color rojo y mancha","Porque pesa mucho"],"Por eso hay que ventilar siempre."],
+ ["¿Cuándo se forma monóxido de carbono?","Cuando algo se quema con poco aire",["Cuando el hielo se derrite","Cuando la sal se disuelve"],"Falta oxígeno para una combustión completa."],
+ ["Hace frío y hay un brasero encendido. ¿Qué es lo seguro para dormir?","Apagarlo y sacarlo del cuarto",["Dejarlo encendido con todo cerrado","Taparlo con una manta"],"Encendido en un cuarto cerrado puede intoxicar a todos."],
+ ["¿Qué se necesita para una combustión?","Algo que se queme, oxígeno y calor para empezar",["Solo algo que se queme y mucha agua","Un imán, hierro y mucho frío"],"Si quitas uno de los tres, el fuego se apaga."],
+ ["Tu hermanito bebió algo de una botella sin etiqueta. ¿Qué haces primero?","Aviso enseguida a un adulto",["Espero a ver si le duele","Le doy otra cosa de beber para mezclarla"],"Busquen atención médica y lleven el envase."]
 ]};
 
 // Para clasificar: [cosa, respuesta, explicación].
@@ -132,6 +235,9 @@ mezclas:{t:"¿Qué es?",ops:[PURA,HOMO,HETE],l:[
  ["Agua con aceite",HETE,"Ves dos capas: no se disuelven."],
  ["Té colado con azúcar disuelta",HOMO,"No distingues sus partes, pero hay varias sustancias."],
  ["Bronce, que es cobre con estaño",HOMO,"Es una mezcla de metales. Se llama aleación."],
+ ["Granola con pasas",HETE,"Distingues la avena y las pasas."],
+ ["Diamante sin impurezas",PURA,"Solo tiene átomos de carbono: es un elemento."],
+ ["Vinagre transparente",HOMO,"Es agua con ácido acético disuelto, y se ve igual por todos lados."],
  ["Oxígeno solo, en un tanque",PURA,"Es un elemento: solo tiene átomos de oxígeno."]]},
 cambios:{t:"¿Qué tipo de cambio es?",ops:[FISICO,QUIMICO],l:[
  ["Romper un vaso",FISICO,"Los pedazos siguen siendo vidrio."],
@@ -141,6 +247,10 @@ cambios:{t:"¿Qué tipo de cambio es?",ops:[FISICO,QUIMICO],l:[
  ["Disolver azúcar en agua",FISICO,"Es una mezcla: el azúcar sigue ahí y la puedes recuperar."],
  ["Hornear un pan",QUIMICO,"La masa se transforma en sustancias con otro sabor y color."],
  ["Freír un huevo",QUIMICO,"Con el calor cambia para siempre: no vuelve a ser líquido al enfriarse."],
+ ["Mezclar arena con sal",FISICO,"Cada una sigue siendo la misma y se pueden separar."],
+ ["Una vela que se consume",QUIMICO,"La cera reacciona con el oxígeno y se forman gases."],
+ ["Un aguayo que pierde color al sol",QUIMICO,"La luz transforma el tinte en otras sustancias."],
+ ["Moldear plastilina",FISICO,"Solo cambia la forma."],
  ["Arrugar un papel",FISICO,"Sigue siendo papel."],
  ["Leche que se pone agria",QUIMICO,"Unas bacterias forman una sustancia nueva, ácida."],
  ["Un charco que se seca",FISICO,"El agua se evapora, pero sigue siendo agua."],
