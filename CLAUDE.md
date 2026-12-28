@@ -1,0 +1,22 @@
+# Curso de Química: guía para agentes
+
+Las reglas completas están en el `CLAUDE.md` del repositorio de la página principal (`<usuario>.github.io`, del mismo dueño que este). **Léelo antes de cambiar algo.** La hoja de ruta (`HOJA_DE_RUTA.md`) y el traspaso (`docs/TRASPASO.md`) están en ese mismo repositorio.
+
+## Lo propio de este curso
+
+- Contenido: `lecciones.js` (lecciones, seguridad y experimentos), `preguntas.js` (opción múltiple y clasificar) y `elementos.js` (los 118 elementos, sus usos y las moléculas). `ejercicios.js` arma los ejercicios, `cuenta.js` guarda el avance e `index.html` lo muestra e imprime.
+- No hay niveles: el contenido es de 1.º de secundaria y lo ven todos, también primaria. No lo bloquees por curso y explica desde cero cada palabra nueva.
+- En las preguntas, la respuesta correcta va primero y solo una opción puede ser válida.
+- La misma semilla debe dar la misma hoja. Si agregas o cambias preguntas, avisa que las hojas ya impresas con ese número pueden cambiar.
+- Los experimentos son con cosas de la cocina, sin fuego, sin frascos cerrados con gas y con un adulto. Nunca uses productos de limpieza.
+- El avance vive en `public.progress` con `course = "quimica"`, y en `localStorage` con el prefijo `quimica:`. Si agregas un dato, agrégalo también en `juntar`, `completo` y `falta`.
+- El repaso usa las 5 cajas de Inglés. El símbolo del elemento es su nombre en la caja.
+- `README.md` dice qué temas se encontraron en un plan de Bolivia y cuáles son una propuesta.
+- Las preguntas son públicas: sirven para practicar, no para certificados.
+
+## Lo mínimo, si no puedes abrir las reglas completas
+
+- Habla en español sencillo. "👨" marca lo que decide el papá.
+- Este repositorio es público: sin claves secretas, contraseñas, nombres, correos ni datos de usuarios.
+- Pregunta antes de cambiar la base de datos, borrar, instalar o publicar. Publica solo lo probado.
+- Si aparece una herramienta nueva e importante, propone un material corto para `aprende/` en la página principal (máximo uno por fase).
