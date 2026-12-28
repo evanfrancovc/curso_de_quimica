@@ -4,6 +4,12 @@ Lecciones, práctica en pantalla, tabla periódica, experimentos seguros y hojas
 El nivel es 1.º de secundaria, pero se explica desde cero y los alumnos de primaria ven todo el contenido.
 Funciona sin cuenta. Con cuenta, el avance se guarda en Supabase.
 
+## Cómo enseña cada lección
+
+Cada lección tiene una idea para empezar, la explicación, un dibujo, ejemplos de la vida diaria, ejercicios resueltos paso a paso del mismo tipo que los de práctica, errores comunes, palabras nuevas y enlaces para profundizar. Los textos y los dibujos son propios (`aprender.js` y `dibujos.js`).
+
+Los enlaces son gratis y casi todos están en español. Se leyeron uno por uno el 28 de diciembre de 2026, y ninguno pide hacer experimentos peligrosos. Los simuladores de PhET se revisaron por su página de presentación, sin jugarlos. Son sitios de otras personas y pueden cambiar: conviene abrirlos con un adulto.
+
 ## De dónde salen los temas
 
 - **En el plan oficial de 1.º de secundaria:** la química como ciencia experimental, su división y su importancia; la materia y sus propiedades; estados y cambios de estado; sustancias puras y mezclas; fenómenos físicos, químicos y alotrópicos (lecciones 1, 2, 4, 5 y 6). También menciona los bioelementos, en Biología (lección 9).
