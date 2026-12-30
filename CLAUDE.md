@@ -17,6 +17,7 @@ Las reglas completas están en el `CLAUDE.md` del repositorio de la página prin
 - El repaso usa las 5 cajas de Inglés. El símbolo del elemento es su nombre en la caja.
 - `README.md` dice qué temas están en el plan oficial de Bolivia y cuáles son una propuesta.
 - Las preguntas son públicas: sirven para practicar, no para certificados.
+- `manual.html` es el manual para quien usa el curso (alumnos y papás); su estilo está en `comun/v1/manual.css` de la página principal. Si cambias un botón, una pantalla o una regla del curso, corrige también el manual. Cabe en dos hojas.
 
 ## Lo mínimo, si no puedes abrir las reglas completas
 
