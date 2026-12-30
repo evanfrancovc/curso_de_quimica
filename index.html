@@ -73,6 +73,7 @@ canvas{display:block;width:100%;border:2px solid #dad5f5;border-radius:10px;box-
 @media print{body{background:#fff;padding:0}.panel{display:none}#vista{overflow:visible}.hoja{margin:0;box-shadow:none;min-height:0;break-after:page}.hoja:last-child{break-after:auto}}
 /* Alto para tocarlo con el dedo */
 a[href="/"]{display:inline-block;padding:12px 0}
+.barra-curso{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px}.barra-curso a{display:inline-block;padding:12px 0}
 </style>
 <style id="papelcss"></style>
 </head>
@@ -120,7 +121,7 @@ function menu(){
  const fila=(texto,nota,onclick)=>{const b=btn("",onclick,"leccion");b.append(el("span",{textContent:texto}),el("span",{textContent:nota}));return b};
  const lecciones=mas=>LECCIONES.flatMap((l,i)=>!!l.mas===mas?[fila(`${l.icono} ${i+1}. ${l.t}`,premio(l.id),()=>leccion(i))]:[]);
  pantalla(true,
-  el("p",{},el("a",{href:"/",textContent:"← Todos los cursos"})),
+  el("p",{className:"barra-curso"},el("a",{href:"/",textContent:"← Todos los cursos"}),el("a",{href:"manual.html",textContent:"📘 Manual"})),
   el("h1",{textContent:"🧪 Curso de Química"}),
   p(Cuenta.texto(),"tip"),
   p("Es un curso de 1.º de secundaria, pero empieza desde cero. Si estás en primaria, también es para ti: ve en orden y a tu ritmo."),
